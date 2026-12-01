@@ -7,7 +7,7 @@ Official Aigency installation packages for Claude Code and Codex. Includes only 
 In Claude Code, enter these commands one at a time:
 
 ```text
-/plugin marketplace add aigencyai/aigency-mcp-plugin
+/plugin marketplace add aigencyai/aigency-plugins
 /plugin install aigency-shopper-intelligence@aigency
 ```
 
@@ -18,7 +18,7 @@ Reload/restart if prompted. Open `/mcp`, select the plugin's `shopper-intelligen
 In your terminal (not an agent's background shell):
 
 ```sh
-codex plugin marketplace add aigencyai/aigency-mcp-plugin
+codex plugin marketplace add aigencyai/aigency-plugins
 codex plugin add aigency-shopper-intelligence@aigency
 ```
 

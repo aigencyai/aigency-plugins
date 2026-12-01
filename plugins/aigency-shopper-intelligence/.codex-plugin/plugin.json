@@ -6,7 +6,7 @@
     "name": "Aigency"
   },
   "homepage": "https://aigency-portal-mcp.web.app/account/settings/mcp",
-  "repository": "https://github.com/aigencyai/aigency-mcp-plugin",
+  "repository": "https://github.com/aigencyai/aigency-plugins",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
