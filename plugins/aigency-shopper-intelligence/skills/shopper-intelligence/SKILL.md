@@ -1,6 +1,6 @@
 ---
 name: shopper-intelligence
-description: Query approved Aigency shopper intelligence aggregates and verify the MCP connection. Use when the user asks about shopper intentions, shopping stages, or assistant resolution.
+description: Query approved Aigency shopper intelligence aggregates and verify the MCP connection. Use when the user asks about brand demand, shopper needs, objections, shopping stages, or assistant resolution.
 ---
 
 Use this plugin's `ask_shopper_intelligence` MCP tool. Authentication and the approved customer/release are enforced by the server; never supply another account, SQL, filters or raw-record arguments.
