@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "shopper-intelligence": {
+    "Aigency": {
       "type": "http",
       "url": "https://portal.aigency.ai/mcp"
     }
