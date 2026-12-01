@@ -1,0 +1,10 @@
+{
+  "name": "aigency-shopper-intelligence",
+  "version": "0.1.0",
+  "description": "Ask about approved shopper intelligence aggregates using your Aigency account.",
+  "author": {
+    "name": "Aigency"
+  },
+  "homepage": "https://aigency-portal-mcp.web.app/account/settings/mcp",
+  "repository": "https://github.com/aigencyai/aigency-mcp-plugin"
+}

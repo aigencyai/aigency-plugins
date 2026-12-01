@@ -1,0 +1,20 @@
+{
+  "name": "aigency",
+  "interface": {
+    "displayName": "Aigency"
+  },
+  "plugins": [
+    {
+      "name": "aigency-shopper-intelligence",
+      "source": {
+        "source": "local",
+        "path": "./plugins/aigency-shopper-intelligence"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

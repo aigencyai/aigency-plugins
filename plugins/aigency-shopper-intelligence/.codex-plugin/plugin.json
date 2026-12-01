@@ -1,0 +1,24 @@
+{
+  "name": "aigency-shopper-intelligence",
+  "version": "0.1.0",
+  "description": "Ask about approved shopper intelligence aggregates using your Aigency account.",
+  "author": {
+    "name": "Aigency"
+  },
+  "homepage": "https://aigency-portal-mcp.web.app/account/settings/mcp",
+  "repository": "https://github.com/aigencyai/aigency-mcp-plugin",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Aigency Shopper Intelligence",
+    "shortDescription": "Ask about approved shopper insights",
+    "developerName": "Aigency",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "How often did the assistant resolve shoppers' questions?"
+    ]
+  }
+}
