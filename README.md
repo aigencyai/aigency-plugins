@@ -8,7 +8,7 @@ In Claude Code, enter these commands one at a time:
 
 ```text
 /plugin marketplace add aigencyai/aigency-plugins
-/plugin install aigency-shopper-intelligence@aigency
+/plugin install aigency@aigency
 ```
 
 Reload/restart if prompted. Open `/mcp`, select the plugin's `Aigency` server and choose **Authenticate**. The installed plugin's `/plugin` details may also offer sign-in. Approve in your browser and return to Claude Code. Keep the client open during approval. Do not paste callback URLs or credentials into chat.
@@ -19,7 +19,7 @@ In your terminal (not an agent's background shell):
 
 ```sh
 codex plugin marketplace add aigencyai/aigency-plugins
-codex plugin add aigency-shopper-intelligence@aigency
+codex plugin add aigency@aigency
 ```
 
 For Codex CLI, run `codex mcp login Aigency` in your own terminal and complete browser approval. In desktop clients supporting repository marketplaces, restart if needed, open Plugins, select the Aigency source and install Aigency, then use its Connect/Sign in action. Availability and labels vary by client version; this is a repository marketplace, not a listing in the curated public directory.
@@ -28,7 +28,7 @@ If your Codex version cannot connect bundled MCP servers through the plugin UI, 
 
 ## Verify
 
-Ask: **How often did the assistant resolve shoppers' questions?**
+Ask: **What are shoppers asking for most?**
 
 A successful real tool response includes the approved dataset release. Only aggregates are available; some breakdowns are withheld for privacy. Installing or signing in alone does not verify a successful query.
 

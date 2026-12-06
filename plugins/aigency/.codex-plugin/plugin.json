@@ -1,6 +1,6 @@
 {
-  "name": "aigency-shopper-intelligence",
-  "version": "0.1.3",
+  "name": "aigency",
+  "version": "0.2.0",
   "description": "Ask about approved shopper intelligence aggregates using your Aigency account.",
   "author": {
     "name": "Aigency"
@@ -18,7 +18,7 @@
       "Read"
     ],
     "defaultPrompt": [
-      "How often did the assistant resolve shoppers' questions?"
+      "What are shoppers asking for most?"
     ],
     "logo": "./assets/logo.png",
     "composerIcon": "./assets/logo.png",
