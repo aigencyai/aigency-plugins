@@ -5,10 +5,10 @@
   },
   "plugins": [
     {
-      "name": "aigency-shopper-intelligence",
+      "name": "aigency",
       "source": {
         "source": "local",
-        "path": "./plugins/aigency-shopper-intelligence"
+        "path": "./plugins/aigency"
       },
       "policy": {
         "installation": "AVAILABLE",

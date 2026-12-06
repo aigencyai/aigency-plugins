@@ -5,10 +5,10 @@
   },
   "plugins": [
     {
-      "name": "aigency-shopper-intelligence",
-      "source": "./plugins/aigency-shopper-intelligence",
+      "name": "aigency",
+      "source": "./plugins/aigency",
       "description": "Ask about approved shopper intelligence aggregates using your Aigency account."
     }
   ],
-  "description": "Aigency shopper intelligence with native OAuth approval"
+  "description": "Aigency with native OAuth approval"
 }
