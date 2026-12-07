@@ -28,7 +28,7 @@ If your Codex version cannot connect bundled MCP servers through the plugin UI, 
 
 ## Verify
 
-Ask: **What are shoppers asking for most?**
+Ask: **What can I ask about this dataset?**
 
 A successful real tool response includes the approved dataset release. Only aggregates are available; some breakdowns are withheld for privacy. Installing or signing in alone does not verify a successful query.
 
